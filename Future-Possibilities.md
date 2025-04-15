@@ -1,9 +1,24 @@
 --- Stuff Actively in My Mind ---
 These features I've thought a lot about or even already in progress. Some are on their way, some have run into difficulties and are on the backburner for now.
 
+- More Fat sprites for the rest of the creatures. It's the focus of the mod, and basically the whole reason it exists! 
+
 - it is POSSIBLE (VERY UNLIKELY) I will add in-between stages for the player sprites alone, and then the current fat sprite would appear when you reach obese.
 
 - mutations for adipophilia/phobia are partially made but unimplemented. This acts basically as an option for if you want the player to be a bit more lustful about their/others' weight gain, or a bit more disgusted. This affects weight gain/loss popups, the messages on weight effects, and perhaps could have certain gameplay effects.
 
 - Flight. This is a problem i'm not entirely sure how to solve, it would make sense that getting too fat would hinder ones' ability to fly, but the way flight is implemented makes this difficult! I would like weight to affect flight, but I'll accept it if it's just too difficult, it's not the priority rn.
+
+- Armor effects! If armor effects are enabled in the options you can already try hearing your armor grow tighter as you gain weight, and outgrowing it entirely. I put this in as a toggleable feature since it behaves weirdly at times and also from the jump is kind of annoying. It's problematic for the flow of the game if you can break your only armour by getting too fat! I'll have to think of a way to manage it so it's not really stupid. Maybe a tinkering skill that allows you to repair/"tailor" clothes cheaply?
+
+- Button-popping. I really liked the idea of seeing a visual projectile effect when you outgrow armour of a button popping off and it can hit people, i thought that was fun as hell. However, it's a pain in the aaaaaassssss to implement! I might ignore it in the end, it's on the backburner for now.
+
+- inflation status effect. Not a huge system or anything, but i thought there's room in the game for something like this. When implemented it would paralyze the player, as well as causing a flight effect, the player would drift around in flight randomly, unable to act until the effect ends.
+
+- Vore. Haven't thought about how it would work at all, zero ideas, it just springs to mind as "this would be suitable for this world". On the backburner for now, probably for a while.
+
+--- Random Thoughts ---
+Off the cuff random ideas that may not go anywhere at all.
+
+-
 
