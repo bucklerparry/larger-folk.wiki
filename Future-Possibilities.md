@@ -15,10 +15,10 @@ These features I've thought a lot about or even already in progress. Some are on
 
 - inflation status effect. Not a huge system or anything, but i thought there's room in the game for something like this. When implemented it would paralyze the player, as well as causing a flight effect, the player would drift around in flight randomly, unable to act until the effect ends.
 
-- Vore. Haven't thought about how it would work at all, zero ideas, it just springs to mind as "this would be suitable for this world". On the backburner for now, probably for a while.
+
 
 --- Random Thoughts ---
 Off the cuff random ideas that may not go anywhere at all.
 
--
+- Vore. Haven't thought about how it would work at all, zero ideas, it just springs to mind as "this would be suitable for this world". On the backburner for now, probably for a while.
 
