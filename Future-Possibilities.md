@@ -17,7 +17,7 @@ These features I've thought a lot about or even already in progress. Some are on
 
 - inflation status effect. Not a huge system or anything, but i thought there's room in the game for something like this. When implemented it would paralyze the player, as well as causing a flight effect, the player would drift around in flight randomly, unable to act until the effect ends.
 
-
+- implement gainer/hedonist faction, and associated creatures/groups. they are interested in learning the locations of legendary chefs.
 
 --- Random Thoughts ---
 Off the cuff random ideas that may not go anywhere at all.
