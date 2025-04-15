@@ -3,6 +3,8 @@ These features I've thought a lot about or even already in progress. Some are on
 
 - More Fat sprites for the rest of the creatures. It's the focus of the mod, and basically the whole reason it exists! 
 
+- More new dialogue and descriptions, they add a lot to me and they're fun to do!
+
 - it is POSSIBLE (VERY UNLIKELY) I will add in-between stages for the player sprites alone, and then the current fat sprite would appear when you reach obese.
 
 - mutations for adipophilia/phobia are partially made but unimplemented. This acts basically as an option for if you want the player to be a bit more lustful about their/others' weight gain, or a bit more disgusted. This affects weight gain/loss popups, the messages on weight effects, and perhaps could have certain gameplay effects.
