@@ -3,7 +3,9 @@ These features I've thought a lot about or even already in progress. Some are on
 
 - More Fat sprites for the rest of the creatures. It's the focus of the mod, and basically the whole reason it exists! 
 
-- More new dialogue and descriptions, they add a lot to me and they're fun to do!
+- More new dialogue/conversation events and descriptions, they add a lot to me and they're fun to do!
+
+- body types! it would be fun to have different body parts store fat differently in a creature depending on some factor, and it'd be fun to have like a huge ass or boobs and effects based on that.
 
 - it is POSSIBLE (VERY UNLIKELY) I will add in-between stages for the player sprites alone, and then the current fat sprite would appear when you reach obese.
 
