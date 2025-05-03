@@ -5,6 +5,8 @@ These features I've thought a lot about or even already in progress. Some are on
 
 - More new dialogue/conversation events and descriptions, they add a lot to me and they're fun to do!
 
+- New Quests! You can find the groundwork of some that will be there eventually. Q Girl harbours certain desires that can be heard after showing her Dardi's thesis paper, and the Alchemist of Bethesda Susa yearns to produce a liquid of their own...
+
 - body types! it would be fun to have different body parts store fat differently in a creature depending on some factor, and it'd be fun to have like a huge ass or boobs and effects based on that.
 
 - it is POSSIBLE (VERY UNLIKELY) I will add in-between stages for the player sprites alone, and then the current fat sprite would appear when you reach obese.
@@ -20,6 +22,8 @@ These features I've thought a lot about or even already in progress. Some are on
 - inflation status effect. Not a huge system or anything, but i thought there's room in the game for something like this. When implemented it would paralyze the player, as well as causing a flight effect, the player would drift around in flight randomly, unable to act until the effect ends.
 
 - implement gainer/hedonist faction, and associated creatures/groups. they are interested in learning the locations of legendary chefs.
+
+- More fattening options. Fattening fluid/gas, devilish fattening traps, psychic weight gain abilities, and more.
 
 --- Random Thoughts ---
 Off the cuff random ideas that may not go anywhere at all.
