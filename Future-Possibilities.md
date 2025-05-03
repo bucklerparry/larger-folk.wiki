@@ -9,7 +9,7 @@ These features I've thought a lot about or even already in progress. Some are on
 
 - body types! it would be fun to have different body parts store fat differently in a creature depending on some factor, and it'd be fun to have like a huge ass or boobs and effects based on that.
 
-- it is POSSIBLE (VERY UNLIKELY) I will add in-between stages for the player sprites alone, and then the current fat sprite would appear when you reach obese.
+- it is POSSIBLE (**VERY** UNLIKELY) I will add in-between stages for the player sprites alone, and then the current fat sprite would appear when you reach obese.
 
 - mutations for adipophilia/phobia are partially made but unimplemented. This acts basically as an option for if you want the player to be a bit more lustful about their/others' weight gain, or a bit more disgusted/embarassed. This affects weight gain/loss popups, the messages on weight effects, and perhaps could have certain gameplay effects.
 
