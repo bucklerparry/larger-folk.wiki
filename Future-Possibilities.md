@@ -25,11 +25,13 @@ I also wanted to add more flavour text for armour tightness, that can relate mor
 - inflation status effect. Not a huge system or anything, but i thought there's room in the game for something like this. When implemented it would paralyze the player, as well as causing a flight effect, the player would drift around in flight randomly, unable to act until the effect ends.
 
 - implement gainer/hedonist faction, and associated creatures/groups. they are interested in learning the locations of legendary chefs.
+UPDATE: this became the partially implemented Adipophilials, or Daughters of Fat. I'll work on them more, but I'm also interested in the possibility of other factions too, with different attitudes...
 
 - More fattening options. Fattening fluid/gas, devilish fattening traps, psychic weight gain abilities, and more.
+- oh one thing added in for the adipophilials was an inherent ability to them that adds calories whenever hp is restored, so i thought maybe that could be fun as like an ability gained from eating part of them, or a skill they teach or something...
+
 
 --- Random Thoughts ---
 Off the cuff random ideas that may not go anywhere at all.
 
-- Vore. Haven't thought about how it would work at all, zero ideas, it just springs to mind as "this would be suitable for this world". On the backburner for now, probably for a while.
-
+- Vore. Haven't thought about how it would work at all, zero ideas, it just springs to mind as "this would be suitable for this world". On the backburner for now, probably for a while. UPDATE: Probably won't add this since it came to my attention there was already a super in-depth vore mod!
