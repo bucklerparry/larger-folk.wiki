@@ -9,13 +9,16 @@ These features I've thought a lot about or even already in progress. Some are on
 
 - body types! it would be fun to have different body parts store fat differently in a creature depending on some factor, and it'd be fun to have like a huge ass or boobs and effects based on that.
 
-- it is POSSIBLE (**VERY** UNLIKELY) I will add in-between stages for the player sprites alone, and then the current fat sprite would appear when you reach obese.
+- it is POSSIBLE (**VERY** UNLIKELY) I will add in-between stages for the player sprites alone, and then the current fat sprite would appear when you reach obese. Update: Well, i did it for some of them hahaaa... i just suddenly felt like it had to be done... I probably wont do them all still, but sometimes it just has to be done...
 
 - mutations for adipophilia/phobia are partially made but unimplemented. This acts basically as an option for if you want the player to be a bit more lustful about their/others' weight gain, or a bit more disgusted/embarassed. This affects weight gain/loss popups, the messages on weight effects, and perhaps could have certain gameplay effects.
 
 - Flight. This is a problem i'm not entirely sure how to solve, it would make sense that getting too fat would hinder ones' ability to fly, but the way flight is implemented makes this difficult! I would like weight to affect flight, but I'll accept it if it's just too difficult, it's not the priority rn.
 
 - Armor effects! If armor effects are enabled in the options you can already try hearing your armor grow tighter as you gain weight, and outgrowing it entirely. I put this in as a toggleable feature since it behaves weirdly at times and also from the jump is kind of annoying. It's problematic for the flow of the game if you can break your only armour by getting too fat! I'll have to think of a way to manage it so it's not really stupid. Maybe a tinkering skill that allows you to repair/"tailor" clothes cheaply?
+UPDATE: Oh, I added this! I think what's there now is a pretty nifty solution, there's still stuff i'd like to add though. 
+I had the idea of a later-game Hammerspace mod that removes all status and visual effects of weight while powered, but running out of power or becoming astrally tethered makes it all pile back on at once, maybe causing a kinetic effect or explosion lol, that could be fun.
+I also wanted to add more flavour text for armour tightness, that can relate more to the style of the armour or specific attributes of it, like overalls straining at the rump too, or belted clothing describing the belt cutting into your tummy, or shirts riding up, etc.
 
 - Button-popping. I really liked the idea of seeing a visual projectile effect when you outgrow armour of a button popping off and it can hit people, i thought that was fun as hell. However, it's a pain in the aaaaaassssss to implement! I might ignore it in the end, it's on the backburner for now.
 
