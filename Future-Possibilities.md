@@ -30,6 +30,8 @@ UPDATE: this became the partially implemented Adipophilials, or Daughters of Fat
 - More fattening options. Fattening fluid/gas, devilish fattening traps, psychic weight gain abilities, and more.
 - oh one thing added in for the adipophilials was an inherent ability to them that adds calories whenever hp is restored, so i thought maybe that could be fun as like an ability gained from eating part of them, or a skill they teach or something...
 
+- Being able to use neuro animators/spray a brain on food that feeds itself to you... could be huge...
+
 
 --- Random Thoughts ---
 Off the cuff random ideas that may not go anywhere at all.
