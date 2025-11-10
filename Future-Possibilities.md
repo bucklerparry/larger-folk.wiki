@@ -27,11 +27,12 @@ I also wanted to add more flavour text for armour tightness, that can relate mor
 - implement gainer/hedonist faction, and associated creatures/groups. they are interested in learning the locations of legendary chefs.
 UPDATE: this became the partially implemented Adipophilials, or Daughters of Fat. I'll work on them more, but I'm also interested in the possibility of other factions too, with different attitudes...
 
-- More fattening options. Fattening fluid/gas, devilish fattening traps, psychic weight gain abilities, and more.
+- More fattening options. Fattening fluid/gas, devilish fattening traps, psychic weight gain abilities, and more. Now that throwing food at someone forces the target to eat it, i'd like it to be blocked by stuff like not having/having a covered mouth, and having it actually cause the food to be eaten rather than just simulating the caloric result.
 - oh one thing added in for the adipophilials was an inherent ability to them that adds calories whenever hp is restored, so i thought maybe that could be fun as like an ability gained from eating part of them, or a skill they teach or something...
 
 - Being able to use neuro animators/spray a brain on food that feeds itself to you... could be huge...
 
+- More hunger stages!! i'd like to add Overfull states like Stuffed, Bursting, yknow...
 
 --- Random Thoughts ---
 Off the cuff random ideas that may not go anywhere at all.
